@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Convite para Professora Maiza</title>
+
+  <!-- Fonte Google: pode trocar por outra se quiser -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Fundo decorativo -->
+  <div class="page-noise"></div>
+  <div class="orb orb-one"></div>
+  <div class="orb orb-two"></div>
+  <div class="grid-background"></div>
+
+  <!-- Tela de loading / abertura -->
+  <section id="intro-screen" class="screen intro-screen active">
+    <div class="container intro-container">
+      <div class="terminal-card">
+        <div class="terminal-header">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+          <span class="terminal-title">convite.exe</span>
+        </div>
+
+        <div class="terminal-body" id="terminal-lines">
+          <!-- As linhas são inseridas pelo JavaScript -->
+        </div>
+      </div>
+
+      <button id="open-invite-btn" class="primary-button hidden">
+        Abrir convite especial
+      </button>
+    </div>
+  </section>
+
+  <!-- Conteúdo principal -->
+  <main id="main-content" class="main-content hidden">
+    <!-- Header -->
+    <header class="site-header">
+      <a href="#home" class="brand">
+        <span class="brand-icon">{ }</span>
+        <span>Deploy da Formatura</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a href="#motivos">Motivos</a>
+        <a href="#jornada">Jornada</a>
+        <a href="#convite-final">Convite</a>
+      </nav>
+    </header>
+
+    <!-- Hero -->
+    <section id="home" class="section hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <span class="eyebrow">Convite oficial da turma</span>
+
+          <h1>
+            Professora Maiza, temos uma missão especial para você.
+          </h1>
+
+          <p class="hero-text">
+            Depois de tantos semestres, provas, projetos, códigos quebrados,
+            prazos apertados e surtos coletivos, chegou a hora de fazer o
+            deploy mais importante da nossa jornada: a nossa formatura.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#motivos" class="primary-button">
+              Ver convite
+            </a>
+            <a href="#convite-final" class="secondary-button">
+              Ir direto para a pergunta
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="code-window">
+            <div class="code-header">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+              <span class="file-name">patrona.config.js</span>
+            </div>
+
+            <pre><code>const turma = {
+  cursos: [
+    "Sistemas de Informação",
+    "Engenharia de Software"
+  ],
+  status: "quase formados",
+  nivelDeCansaco: "alto",
+  gratidao: "infinita",
+};
+
+const professora = "Maiza";
+
+if (professora === "Maiza") {
+  convite.enviar({
+    cargo: "Patrona da Turma",
+    emocao: true,
+    confetes: true
+  });
+}</code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção engraçada -->
+    <section class="section error-section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">Um bug histórico do curso</span>
+          <h2>Erro 404: professoras mulheres quase não encontradas.</h2>
+          <p>
+            Durante a nossa jornada em TI, encontramos muitos desafios:
+            códigos que não rodavam, trabalhos em grupo, prazos apertados e
+            algumas crises existenciais. Mas uma coisa também ficou evidente:
+            professoras mulheres foram raridade no nosso percurso.
+          </p>
+        </div>
+
+        <div class="terminal-card small-terminal reveal">
+          <div class="terminal-header">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="terminal-title">busca_de_referencias.log</span>
+          </div>
+
+          <div class="terminal-body static-terminal">
+            <p><span>&gt;</span> buscando professoras mulheres no curso...</p>
+            <p><span>&gt;</span> resultado encontrado: poucas referências</p>
+            <p><span>&gt;</span> destaque detectado: Professora Maiza</p>
+            <p><span>&gt;</span> impacto na turma: significativo</p>
+            <p><span>&gt;</span> status: referência confirmada ✅</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Motivos -->
+    <section id="motivos" class="section reasons-section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">Por que a senhora?</span>
+          <h2>Porque algumas pessoas não passam pela nossa história. Elas ficam.</h2>
+          <p>
+            Escolher uma patrona não é só escolher um nome para a cerimônia.
+            É reconhecer alguém que representa parte da caminhada, dos valores
+            e da memória da turma.
+          </p>
+        </div>
+
+        <div class="cards-grid">
+          <article class="reason-card reveal">
+            <span class="card-number">01</span>
+            <h3>Presença</h3>
+            <p>
+              Porque sua presença fez diferença em uma área onde ainda precisamos
+              ver mais mulheres ocupando espaços de referência.
+            </p>
+          </article>
+
+          <article class="reason-card reveal">
+            <span class="card-number">02</span>
+            <h3>Inspiração</h3>
+            <p>
+              Porque sua trajetória nos lembra que tecnologia também é feita com
+              coragem, sensibilidade, inteligência e propósito.
+            </p>
+          </article>
+
+          <article class="reason-card reveal">
+            <span class="card-number">03</span>
+            <h3>Memória</h3>
+            <p>
+              Porque, entre aulas, conversas e aprendizados, a senhora se tornou
+              parte importante da nossa formação.
+            </p>
+          </article>
+
+          <article class="reason-card reveal">
+            <span class="card-number">04</span>
+            <h3>Representatividade</h3>
+            <p>
+              Porque escolher você também é reconhecer a importância de uma mulher
+              que marcou nossa jornada em TI.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Jornada -->
+    <section id="jornada" class="section timeline-section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">Nossa jornada</span>
+          <h2>De calouros perdidos a quase formandos.</h2>
+          <p>
+            Foi uma caminhada intensa, cheia de versões, atualizações,
+            correções de bugs e aprendizados que nenhuma documentação explicava direito.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <span class="timeline-dot"></span>
+            <div>
+              <h3>Primeiros períodos</h3>
+              <p>Entramos achando que sabíamos alguma coisa. Logo descobrimos que era só o tutorial.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <span class="timeline-dot"></span>
+            <div>
+              <h3>Meio do curso</h3>
+              <p>Aprendemos que “só mais um ajuste” nunca era só mais um ajuste.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <span class="timeline-dot"></span>
+            <div>
+              <h3>Projetos, provas e trabalhos</h3>
+              <p>Sobrevivemos a bugs, apresentações, requisitos mudando e trabalhos em grupo.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <span class="timeline-dot"></span>
+            <div>
+              <h3>Reta final</h3>
+              <p>Chegamos até aqui mais cansados, mais experientes e muito gratos.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <span class="timeline-dot"></span>
+            <div>
+              <h3>Formatura</h3>
+              <p>Agora queremos encerrar esse ciclo com alguém que representa muito para a nossa turma.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Depoimentos -->
+    <section class="section messages-section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">Logs de gratidão</span>
+          <h2>Mensagens que a turma deixou no sistema.</h2>
+          <p>
+            Aqui vocês podem trocar os textos por mensagens reais dos alunos.
+          </p>
+        </div>
+
+        <div class="messages-grid">
+          <article class="message-card reveal">
+            <p>
+              “Obrigada por ter feito parte da nossa formação de um jeito tão especial.”
+            </p>
+            <span>— Turma de TI</span>
+          </article>
+
+          <article class="message-card reveal">
+            <p>
+              “Sua presença no curso foi importante não só como professora, mas como referência.”
+            </p>
+            <span>— Sistemas de Informação</span>
+          </article>
+
+          <article class="message-card reveal">
+            <p>
+              “Entre tantos professores, a senhora foi uma das pessoas que realmente marcou nossa caminhada.”
+            </p>
+            <span>— Engenharia de Software</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Suspense -->
+    <section class="section suspense-section">
+      <div class="container narrow">
+        <div class="suspense-card reveal">
+          <span class="eyebrow">Último commit</span>
+          <h2>Chegamos à versão final da nossa jornada.</h2>
+          <p>
+            Todo sistema importante precisa de uma pessoa especial assinando a
+            versão de lançamento. E para nós, não faria sentido encerrar esse
+            ciclo sem convidar alguém que marcou a nossa história.
+          </p>
+
+          <a href="#convite-final" class="primary-button">
+            Ver convite oficial
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Convite final -->
+    <section id="convite-final" class="section final-section">
+      <div class="container">
+        <div class="final-card reveal" id="question-card">
+          <span class="eyebrow">Convite oficial</span>
+
+          <h2>
+            Professora Maiza, você aceita ser a patrona da nossa turma?
+          </h2>
+
+          <p>
+            Prometemos tentar não quebrar o sistema da formatura.
+            Pelo menos não antes da cerimônia.
+          </p>
+
+          <div class="answer-area" id="answer-area">
+            <button id="yes-btn" class="yes-button">
+              Sim, eu aceito 💚
+            </button>
+
+            <button id="no-btn" class="no-button" aria-label="Botão não">
+              Não
+            </button>
+          </div>
+
+          <small class="hint">
+            Dica: algumas respostas podem estar bloqueadas pelo sistema.
+          </small>
+        </div>
+
+        <div class="success-card hidden" id="success-card">
+          <div class="success-icon">🎉</div>
+
+          <h2>Convite aceito com sucesso!</h2>
+
+          <p>
+            Agora sim, o deploy da nossa formatura está oficialmente autorizado.
+            Professora Maiza, é uma honra para nós ter você como patrona.
+            Obrigado por fazer parte da nossa história.
+          </p>
+
+          <button id="restart-btn" class="secondary-button">
+            Rever convite
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Canvas dos confetes -->
+  <canvas id="confetti-canvas"></canvas>
+
+  <script src="./script.js"></script>
+</body>
+</html>
