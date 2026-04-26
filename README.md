@@ -4,7 +4,7 @@ Site estático criado para convidar a Professora Maiza para ser patrona da turma
 
 ## Arquivos
 
-- `index.html` — estrutura e textos do site.
+- `index.html` — estrutura, textos do site, lista dos alunos e informações da colação.
 - `styles.css` — aparência visual, cores, fontes, responsividade e animações.
 - `script.js` — loading animado, botão "Não" fugindo e confetes.
 - `README.md` — instruções rápidas.
@@ -22,7 +22,10 @@ Procure por:
 - `Professora Maiza`
 - `Sistemas de Informação`
 - `Engenharia de Software`
-- `Logs de gratidão`
+- `Assinaturas do convite`
+- `Colação de Grau`
+- `09/08/2026`
+- `Teatro João Paulo II`
 - `Professora Maiza, você aceita ser a patrona da nossa turma?`
 
 ## Onde editar as cores

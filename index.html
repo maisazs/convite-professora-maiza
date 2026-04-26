@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -10,11 +11,11 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
     href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@500;600;700&display=swap"
-    rel="stylesheet"
-  >
+    rel="stylesheet">
 
   <link rel="stylesheet" href="./styles.css" />
 </head>
+
 <body>
   <!-- Fundo decorativo -->
   <div class="page-noise"></div>
@@ -55,6 +56,7 @@
 
       <nav class="nav-links" aria-label="Navegação principal">
         <a href="#motivos">Motivos</a>
+        <a href="#colacao">Colação</a>
         <a href="#jornada">Jornada</a>
         <a href="#convite-final">Convite</a>
       </nav>
@@ -75,15 +77,6 @@
             prazos apertados e surtos coletivos, chegou a hora de fazer o
             deploy mais importante da nossa jornada: a nossa formatura.
           </p>
-
-          <div class="hero-actions">
-            <a href="#motivos" class="primary-button">
-              Ver convite
-            </a>
-            <a href="#convite-final" class="secondary-button">
-              Ir direto para a pergunta
-            </a>
-          </div>
         </div>
 
         <div class="hero-visual reveal">
@@ -114,6 +107,45 @@ if (professora === "Maiza") {
     confetes: true
   });
 }</code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Informações da colação -->
+    <section id="colacao" class="section event-section">
+      <div class="container">
+        <div class="event-card reveal">
+          <div class="event-copy">
+            <span class="eyebrow">Save the date</span>
+            <h2>O grande deploy já tem data, hora e local.</h2>
+            <p>
+              Esse convite não é só para uma cerimônia. É para estar com a gente
+              no fechamento de uma jornada que teve código, café, ansiedade,
+              aprendizado e muita história para contar.
+            </p>
+          </div>
+
+          <div class="event-details" aria-label="Informações da colação de grau">
+            <div class="event-detail">
+              <span>Evento</span>
+              <strong>Colação de Grau</strong>
+            </div>
+
+            <div class="event-detail">
+              <span>Data</span>
+              <strong>09/08/2026</strong>
+            </div>
+
+            <div class="event-detail">
+              <span>Horário</span>
+              <strong>19h</strong>
+            </div>
+
+            <div class="event-detail full">
+              <span>Local</span>
+              <strong>Teatro João Paulo II</strong>
+            </div>
           </div>
         </div>
       </div>
@@ -261,38 +293,47 @@ if (professora === "Maiza") {
       </div>
     </section>
 
-    <!-- Depoimentos -->
-    <section class="section messages-section">
+    <!-- Alunos participantes -->
+    <section class="section signatures-section">
       <div class="container">
         <div class="section-heading reveal">
-          <span class="eyebrow">Logs de gratidão</span>
-          <h2>Mensagens que a turma deixou no sistema.</h2>
+          <span class="eyebrow">Assinaturas do convite</span>
+          <h2>Este commit coletivo foi assinado por nós.</h2>
           <p>
-            Aqui vocês podem trocar os textos por mensagens reais dos alunos.
+            Não teremos depoimentos longos aqui. Só os nomes de quem participou
+            dessa homenagem/convite e quer muito ver a senhora como patrona
+            da nossa turma.
           </p>
         </div>
 
-        <div class="messages-grid">
-          <article class="message-card reveal">
-            <p>
-              “Obrigada por ter feito parte da nossa formação de um jeito tão especial.”
-            </p>
-            <span>— Turma de TI</span>
-          </article>
+        <div class="signatures-panel reveal">
+          <div class="signatures-header">
+            <span class="pulse-dot"></span>
+            <p>participantes_confirmados.json</p>
+          </div>
 
-          <article class="message-card reveal">
-            <p>
-              “Sua presença no curso foi importante não só como professora, mas como referência.”
-            </p>
-            <span>— Sistemas de Informação</span>
-          </article>
+          <div class="signatures-grid" aria-label="Lista de alunos participantes">
+            <div class="signature-chip"><span>A</span>Antônio</div>
+            <div class="signature-chip"><span>B</span>Breno</div>
+            <div class="signature-chip"><span>C</span>Cauã</div>
+            <div class="signature-chip"><span>E</span>Ernane</div>
+            <div class="signature-chip"><span>G</span>Guilherme C</div>
+            <div class="signature-chip"><span>I</span>Igor</div>
+            <div class="signature-chip"><span>J</span>Jacob</div>
+            <div class="signature-chip"><span>L</span>Leonan</div>
+            <div class="signature-chip"><span>L</span>Luan</div>
+            <div class="signature-chip"><span>L</span>Luanna</div>
+            <div class="signature-chip"><span>L</span>Lucimar</div>
+            <div class="signature-chip"><span>M</span>Mayza</div>
+            <div class="signature-chip"><span>M</span>Matheus</div>
+            <div class="signature-chip"><span>R</span>Raphael</div>
+          </div>
 
-          <article class="message-card reveal">
-            <p>
-              “Entre tantos professores, a senhora foi uma das pessoas que realmente marcou nossa caminhada.”
-            </p>
-            <span>— Engenharia de Software</span>
-          </article>
+          <div class="signatures-footer">
+            <span>14 alunos</span>
+            <span>1 convite</span>
+            <span>100% de esperança no botão “Sim”</span>
+          </div>
         </div>
       </div>
     </section>
@@ -305,8 +346,8 @@ if (professora === "Maiza") {
           <h2>Chegamos à versão final da nossa jornada.</h2>
           <p>
             Todo sistema importante precisa de uma pessoa especial assinando a
-            versão de lançamento. E para nós, não faria sentido encerrar esse
-            ciclo sem convidar alguém que marcou a nossa história.
+            versão de lançamento. E para nós, não faria sentido chegar à colação
+            de grau, no dia 09/08/2026, sem convidar alguém que marcou a nossa história.
           </p>
 
           <a href="#convite-final" class="primary-button">
@@ -331,6 +372,10 @@ if (professora === "Maiza") {
             Pelo menos não antes da cerimônia.
           </p>
 
+          <small class="hint">
+            Dica: algumas respostas podem estar bloqueadas pelo sistema.
+          </small>
+
           <div class="answer-area" id="answer-area">
             <button id="yes-btn" class="yes-button">
               Sim, eu aceito 💚
@@ -340,10 +385,6 @@ if (professora === "Maiza") {
               Não
             </button>
           </div>
-
-          <small class="hint">
-            Dica: algumas respostas podem estar bloqueadas pelo sistema.
-          </small>
         </div>
 
         <div class="success-card hidden" id="success-card">
@@ -370,4 +411,5 @@ if (professora === "Maiza") {
 
   <script src="./script.js"></script>
 </body>
+
 </html>
